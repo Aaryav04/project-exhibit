@@ -1,0 +1,12 @@
+langchain-postgres
+langchain-google-genai
+langchain-community
+langgraph
+langgraph-cli
+
+psycopg2-binary
+psycopg[binary]
+
+python-dotenv
+pydantic
+pydantic-settings
